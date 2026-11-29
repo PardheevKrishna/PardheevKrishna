@@ -1,9 +1,9 @@
 {
   "username": "PardheevKrishna",
-  "generated_at": "2026-11-28T15:30:48Z",
+  "generated_at": "2026-11-29T15:32:40Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
   "total_contributions": 0,
   "active_days": 0,
@@ -19,7 +19,7 @@
     "end": null
   },
   "best_day": {
-    "date": "2025-11-23",
+    "date": "2025-11-30",
     "count": 0
   },
   "monthly": [
@@ -77,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
